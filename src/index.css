@@ -1,0 +1,7 @@
+
+body{
+    background: linear-gradient(rgb(200, 208, 211), rgb(150, 152, 153));
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+}
